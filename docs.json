@@ -92,6 +92,7 @@
         "icon": "clipboard-check",
         "pages": [
           "creating-and-managing-recommendations",
+          "recommendation-templates",
           "the-recommendation-record"
         ]
       },

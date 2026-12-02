@@ -61,7 +61,7 @@ The client record is organised into tabs. Each tab groups related information.
   <Accordion title="Sites">
     Lists all sites associated with this client, with each site's **Last Survey** date, number of **Open Recommendations**, **TIV**, and **Classification**. Click **Add Site** to create a new site, or click a site to open its record. You can filter the sites by **Site Occupancy**, **Country** and **TIV**.
 
-    A **Site Occupancy Breakdown** chart at the top of the tab groups the client's sites by occupancy, based on each site's **SIC Code**. See [Creating sites](/creating-sites) and [The site record](/the-site-record) for more detail.
+    A **Site Occupancy Breakdown** chart at the top of the tab groups the client's sites by occupancy, based on each site's **SIC Code**. If the client has [business units](#business-units), a **Sites by Business Unit** chart is shown alongside it. See [Creating sites](/creating-sites) and [The site record](/the-site-record) for more detail.
   </Accordion>
   <Accordion title="Activities">
     Shows all activities logged or scheduled for this client across all sites, with summary cards for completion and overdue activities. See [Activity records](/activity-records). See [Activities overview](/activities-overview) and [Scheduling activities](/scheduling-activities) for more detail.
@@ -85,6 +85,30 @@ The client record is organised into tabs. Each tab groups related information.
     The internal teams assigned to manage this client. Click **Assign Team(s)** to add a team to the client. Users can only see and edit clients that belong to their team(s). See [Team management](/team-management). See [Team management](/team-management) for more detail.
   </Accordion>
 </AccordionGroup>
+
+## Business units
+
+Business units let you group a client's sites — for example, by division or region — so you can see each group's figures side by side.
+
+### Adding a business unit
+
+1. Open the client record and go to the **Sites** tab.
+2. Click **Add Business Unit**.
+3. Enter a **Name** and, optionally, a **Description**.
+4. Under **Sites**, select the sites that belong to the unit. Each site shows which unit it's currently in, or **Unassigned**.
+5. Click **Add Business Unit**.
+
+A site can only belong to one business unit.
+
+### Viewing sites by business unit
+
+Once a client has business units, the **Sites** tab groups sites by unit. Each unit shows its number of sites, total **TIV**, and number of open recommendations. Expand a unit to see its sites. Sites that aren't in a unit are listed under **Unassigned**.
+
+Use the two buttons to the right of **Add Site** to switch between **Group sites by business unit** and **List sites individually**. The individual list adds a **Business Unit** column and a **Business Unit** filter.
+
+To rename a unit or change its sites, open the **`···`** menu on the unit and select **Edit business unit**. Select **Delete business unit** to remove it.
+
+You can also change a site's business unit from the [site record](/the-site-record#site-details-panel).
 
 ## Client details panel
 

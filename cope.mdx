@@ -5,11 +5,28 @@ description: "How to complete COPE data for a survey in TruRisk."
 
 COPE stands for **Construction, Occupancy, Protection, and Exposure**. It is the structured dataset that captures the physical and operational characteristics of a site, and forms the foundation of the risk assessment for that survey.
 
-To add COPE data, open the survey record, go to the **COPE** tab, and click **Add Cope**.
+To add COPE data, open the survey record, go to the **COPE** tab, and click **Add Cope**. To change existing COPE data, click **Edit COPE**.
 
-<Info>
-  Units can be toggled between **Metric** and **Imperial** at the top of the Construction section.
-</Info>
+## The COPE form
+
+The form is split into the four COPE sections, and each section is split into groups of related fields.
+
+The **section navigator** on the left of the form shows:
+
+- **COPE completion** — the percentage of COPE fields filled in across the whole form
+- Each section with the number of fields complete (for example, **27/29**). Click a section to jump to it.
+- **Units** — switch between **Metric** and **Imperial**
+
+Each group shows **Complete** once all its fields are filled in.
+
+Fields use controls suited to the data:
+
+- **Yes / No** buttons for yes-or-no questions
+- Searchable pickers for long lists, such as the **SIC code**
+- Percentage fields that must total 100%, with a running total shown underneath
+- **Add notes** under a field, to add a short note about that answer. Click **Remove** to delete a note.
+
+Each section ends with an optional **Narrative**. Click **Save Changes** to save the form.
 
 ## Construction
 
@@ -19,28 +36,23 @@ Captures information about how the site is built.
 
 | Field | Description |
 | --- | --- |
-| ISO Class | The site's ISO construction classification |
-| Fire Resistant (%) | Percentage of the facility that is fire resistant |
-| Non-Combustible (%) | Percentage that is non-combustible |
-| Combustible (%) | Percentage that is combustible |
+| ISO class | The site's ISO construction classification |
+| Total floor area, all buildings | Calculated automatically as the sum of the buildings' floor areas |
+| Fire resistant / Non-combustible / Combustible | The percentage of the facility in each category. These must total 100% |
 
-**Building details:**
-
-Each building at the site can be captured separately. Click **Add Building** to add additional buildings.
+**Buildings** — click **Add building** to add each building at the site. Each building shows a summary line (construction class, storeys, floor area and year built) and how many of its fields are complete.
 
 | Field | Description |
 | --- | --- |
 | Name | Building identifier or name |
-| Building Construction | Construction type for this building |
-| Number of Stories High | Above-ground stories |
+| Building construction | Construction type for this building |
+| Storeys above ground | Above-ground storeys |
 | Height | Building height |
-| Number of Basement Levels | Below-ground levels |
-| Total Floor Area | Total floor area (ft² or m²) |
-| Number of Fire Areas | Number of distinct fire compartments |
-| Construction Year | Year the building was constructed |
-| Last Addition Year | Year of the most recent addition or major renovation |
-
-A free-text **Narrative** field is also available for additional construction notes.
+| Basement levels | Below-ground levels |
+| Total floor area | Total floor area (m² or ft²) |
+| Fire areas | Number of distinct fire compartments |
+| Construction year | Year the building was constructed |
+| Last addition year | Year of the most recent addition or major renovation |
 
 ## Occupancy
 
@@ -48,78 +60,61 @@ Captures how the site is used and who works there.
 
 | Field | Description |
 | --- | --- |
-| Industry Classification | Industry sector |
-| SIC Code | Standard Industrial Classification code |
-| Number of Employees | Total headcount |
-| Working Days per Week | Typical working days |
-| Working Hours per Day | Typical working hours |
-
-**Facility Function Allocation** — enter the percentage of the facility dedicated to each function:
-
-Manufacturing, Warehousing, Office, Retail, Other.
+| SIC code | Standard Industrial Classification code, chosen from a searchable list |
+| Number of employees | Total headcount |
+| Working days per week | Typical working days |
+| Working hours per day | Typical working hours |
+| Multi-tenant facility | Yes / No |
 
 ## Protection
 
-Captures all fire protection, security, and emergency response measures in place at the site.
+Captures fire protection and emergency response at the site.
 
-**Inspections** — record whether the following are in place and up to date: Automatic Sprinkler Valve Inspections, Fire Pump Inspections, Alarm Testing, Fire Door Maintenance Test, Extinguisher Maintenance Inspection.
-
-**Management** — rate practices across: Housekeeping, Surveillance, Smoking Controls, General Maintenance, Contractor Supervision, Hot Work Monitoring, Impairments Handling, Emergency Organisation, Management of Change.
-
-**Water Supply:**
-
-| Field | Description |
-| --- | --- |
-| Water Supply Evaluation | Overall assessment of water supply adequacy |
-| Water Supply Duration | Estimated supply duration |
-| Public Water Supply Type | Type of municipal supply |
-| Private Water Supply Type | Type of on-site supply (if applicable) |
+**Water supply** — Water supply evaluation, Water supply duration, Public water supply type, and Private water supply type.
 
 **Sprinklers:**
 
 | Field | Description |
 | --- | --- |
-| Automatic Sprinklers Evaluation | Overall sprinkler system assessment |
-| Adequate Design (%) | Proportion of facility with adequate sprinkler design |
-| Deficient Design (%) | Proportion with deficient design |
-| Area Needing Sprinklers (%) | Unsprinklered area that should be covered |
-| Area Not Needing Sprinklers (%) | Area where sprinklers are not required |
-| Sprinkler Valves Locked? | Yes / No |
-| Waterflow Alarm? | Yes / No |
-| Fire Pump Monitored? | Yes / No |
-| Valve Tamper Alarms? | Yes / No |
+| Area with sprinklers | The percentage with **Adequate design** and **Deficient design**. These must total 100% |
+| Area without sprinklers | The percentage that **Needs sprinklers** and that is **Not needed**. These must total 100% |
+| Sprinkler valves locked | Yes / No |
+| Waterflow alarm | Yes / No |
+| Fire pump monitored | Yes / No |
+| Valve tamper alarms | Yes / No |
 
-**Other Fire Protection** — Special Hazards Protection Evaluation; presence of Special Protection, Hose, Hydrants, Extinguishers.
-
-**Fire Detection** — Alarms, Other Alarms, Smoke or Heat Detectors, Intrusion Detection.
-
-**Emergency Response:**
+**Emergency response:**
 
 | Field | Description |
 | --- | --- |
-| ISO Community Rating | Local fire department ISO rating |
-| Emergency Organisation Type | Public / private / brigade |
-| Public Fire Department Type | Department classification |
-| Nearest Fire Department | Distance to nearest station |
-| Emergency Organisation Training | Training frequency and type |
-
-**Infrared Inspection** — Infrared Scans (Yes / No), Infrared Inspection Organisation.
-
-**External Fire Exposure** — documents exposure risks from neighbouring properties or processes.
+| ISO community rating | Local fire department ISO rating |
+| Emergency organisation type | Public / private / brigade |
+| Public fire department type | Department classification |
+| Nearest fire department | Distance to the nearest station |
+| Response time | Fire department response time, in minutes |
 
 ## Exposure
 
-Captures hazard and storage information that affects the site's risk profile.
+Captures natural hazards, site hazards, storage and neighbouring risks.
+
+**NatCat exposure** — a rating for each natural catastrophe peril: fluvial flood, pluvial flood, storm surge, earthquake, tsunami, windstorm, hailstorm, tornado, landslide, wildfire and lightning.
+
+**Hazards:**
 
 | Field | Description |
 | --- | --- |
-| Occupancy Hazard Class | Classification of the primary occupancy hazard |
-| Common Hazards | Typical hazards associated with the occupancy |
-| Special Hazards | Unusual or elevated hazards present |
-| Storage Type | Type of goods or materials stored |
-| Max. Storage Height | Maximum height of stored goods |
-| Commodity Class | Commodity classification for storage risk assessment |
+| Occupancy hazard class | Classification of the primary occupancy hazard |
+| Common hazards | Typical hazards associated with the occupancy |
+| Special hazards | Unusual or elevated hazards present |
 
-### Third party exposure
+**Storage** — Storage type, Max. storage height, and Commodity class.
 
-At the end of the Exposure section, click the edit icon on **Third Party Exposure** to describe neighbouring properties. The narrative starts with a table of **neighbouring occupations** to the **North**, **South**, **East** and **West** of the site. Fill in the table, add any further detail below it, and click **Save Narrative**. The table is included in the full [Survey Report](/exporting-survey-reports).
+### Other exposures
+
+| Field | Description |
+| --- | --- |
+| Non-standard exposure present | Yes / No |
+| Third-party exposure present | Yes / No |
+| Third-party exposure notes | A description of neighbouring properties |
+
+The **Third-party exposure notes** start with a table of **neighbouring occupations** to the **North**, **South**, **East** and **West** of the site. Fill in the table and add any further detail below it. The table is included in the full [Survey Report](/exporting-survey-reports).
