@@ -90,6 +90,18 @@ description: "Answers to common questions about using the TruRisk Risk Engineer 
   <Accordion title="Can I recover something I deleted?">
     Treat every deletion as permanent. TruRisk always asks you to confirm before deleting, and warns that the action can't be undone. In some cases the TruRisk team may be able to help, but recovery isn't always possible — so double-check before you confirm.
   </Accordion>
+  <Accordion title="Why doesn't my bulk import work?">
+    Check these first:
+
+    - **Start from the template.** Download it from [Bulk importing clients](/bulk-importing-clients) or [Bulk importing sites](/bulk-importing-sites) and replace the sample rows with your own data.
+    - **Use the first sheet.** Only the first sheet of an `.xlsx` file is imported. Move your data there, or save that sheet on its own as a `.csv`.
+    - **Put the headers in row 1.** The first row must be the column headers, with the data starting on row 2. Remove any titles, notes or blank rows above them.
+    - **Confirm every mapping.** On the mapping screen, click the tick for each field you want. Fields that aren't confirmed are ignored, even if they were matched automatically, and you can't continue until the required fields are confirmed.
+    - **Keep company names identical.** Rows are grouped into one client by Company Name, so spell it the same way on every row.
+    - **Check for existing records.** The import only creates new clients and sites. A row whose client or site already exists in TruRisk is skipped.
+
+    The results screen after an import shows which rows failed and why. Fix those rows in your file and run the import again; records that were already created won't be duplicated.
+  </Accordion>
 </AccordionGroup>
 
 ## Recommendations
