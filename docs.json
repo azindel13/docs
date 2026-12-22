@@ -46,7 +46,8 @@
         "pages": [
           "the-navigation-menu",
           "records-and-tabs",
-          "currency"
+          "currency",
+          "language"
         ],
         "icon": "sidebar"
       },
@@ -84,7 +85,8 @@
           "survey-details",
           "cope",
           "insured-values-and-loss-estimates",
-          "risk-classifications-and-scoring"
+          "risk-classifications-and-scoring",
+          "photo-library"
         ]
       },
       {
