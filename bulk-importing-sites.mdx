@@ -3,6 +3,8 @@ title: "Bulk importing sites"
 description: "How to import multiple sites at once into an existing client record."
 ---
 
+import { ImportTemplateDownload } from "/snippets/import-templates.jsx";
+
 The bulk site import lets you add multiple sites to an existing client at once by uploading a spreadsheet. All imported sites will be created under the client record you start the import from.
 
 To start an import, open the client record, go to the **Sites** tab, click the **···** menu, and select **Import Sites for this Client**.
@@ -23,9 +25,11 @@ Accepted formats: `.xlsx`, `.csv`
 
 The file should contain one row per site. Company-level fields are not required, since all sites will be linked to the current client.
 
-<Card title="Download the template" icon="file-csv" href="/files/trurisk-sites-import-template.csv">
-  A site import template with the column headers TruRisk expects and sample data for four sites. Replace the sample rows with your own data before importing.
-</Card>
+<ImportTemplateDownload template="sites">
+  <Card title="Download the template" icon="file-csv" className="cursor-pointer hover:!border-primary dark:hover:!border-primary-light">
+    A site import template with the column headers TruRisk expects and sample data for four sites. Replace the sample rows with your own data before importing.
+  </Card>
+</ImportTemplateDownload>
 
 ## Step 2: Map fields
 
