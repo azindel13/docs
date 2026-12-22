@@ -7,7 +7,8 @@
 - Configuration lives in `docs.json`. Add every new page to the menu there.
 - Run `mint dev` to preview locally.
 - Run `mint broken-links` to check links.
-- Screenshots sit in `images/guide/`, CSV import templates in `files/`, and the logo in `logo/`.
+- Screenshots sit in `images/guide/` and the logo in `logo/`.
+- The CSV import templates sit in `snippets/import-templates.jsx`, not as `.csv` files. Mintlify serves `.csv` files only on Enterprise plans, so the bulk import pages download the templates from the page instead.
 - Changes reach the live site when they merge to `main`.
 
 ## Writing rules
